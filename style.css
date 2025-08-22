@@ -1,0 +1,54 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    list-style: none;
+    text-decoration: none;
+    border: none;
+    box-sizing: border-box;
+}
+.primeira_divisao{
+ display: flex;
+ justify-content: space-between;
+ padding: 2px 72px;
+
+}
+.primeiro_menu{
+   
+    
+
+}
+.primeiro_menu li{
+    display: inline;
+    
+
+}
+.pesquisar{
+  
+}
+
+.segunda_divisao{
+    background-color: #009697;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2px 72px;
+
+ 
+  
+}
+
+.segundo_menu li
+{
+    display: inline;
+    margin-left: 12px;
+    color: #fff;
+    
+}
+.logotipo{
+    width: 150px;
+    
+}
+.logotipo img{
+    width: 100%;
+    
+}
